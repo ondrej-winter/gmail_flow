@@ -1,0 +1,14 @@
+{
+  "project": "Gmail Flow - Gmail API Integration Library",
+  "language": "Python",
+  "projectType": "library",
+  "tooling": {
+    "packageManager": "uv",
+    "pythonVersion": "3.11+",
+    "linting": ["ruff"],
+    "formatting": ["ruff"],
+    "testing": ["pytest"]
+  },
+  "layers": ["Domain", "Application", "Infrastructure"],
+  "architecture": "hexagonal"
+}
